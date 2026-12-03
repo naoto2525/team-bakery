@@ -1,8 +1,17 @@
 /* ========== コンテンツ ========== */
+.contents {
+  display: flex;
+  justify-content: space-between;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
 .history-list {
+  flex: 1;
   border-left: 3px solid #8b5a2b;
   padding-left: 25px;
-  margin: 40px 20px 70px 15%;
+  margin-top: 50px;
+  margin-right: 30px;
   font-family: "Zen Kurenaido", "Hiragino Sans", "Noto Sans JP", sans-serif;
 }
 .history-list dt {
@@ -15,4 +24,33 @@
 }
 .history-item {
   margin-bottom: 20px;
+}
+
+/* ========== 画像 ========== */
+.history-img {
+  flex: 1;
+  margin-top: 70px;
+  max-width: 400px;
+  max-height: 300px;
+}
+.history-img img {
+  display: block;
+  width: 100%;
+  border-radius: 3px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .contents {   
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 20px;
+  }
+  .history-list {
+    margin-right: 0;
+  }
+  .history-img {    
+    margin: 50px 10% 0;
+  }
 }

@@ -410,3 +410,89 @@ main h2::after {
     transition: none;
   }
 }
+
+/* ========== 店内の様子(gallery.html)専用 ========== */
+.gallery-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.gallery-item {
+  margin: 0;
+  overflow: hidden;
+  background-color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(74, 51, 32, 0.1);
+}
+
+.gallery-item figcaption {
+  padding: 12px 18px;
+  font-size: 15px;
+  color: #5a4028;
+  border-bottom: 1px solid #f0e2c8;
+}
+
+.gallery-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center top;
+  background-color: #f3e6d0;
+  color: transparent;
+}
+
+
+/* ========== こだわり(quality.html)専用 ========== */
+.quality-lead {
+  margin: 0 0 40px;
+  color: #5a4028;
+  line-height: 2;
+}
+
+.quality-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.quality-item {
+  display: flex;
+  gap: 28px;
+  padding: 32px 36px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(74, 51, 32, 0.1);
+}
+
+.quality-num {
+  flex: none;
+  font-family: "Zen Kurenaido", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  font-size: 48px;
+  line-height: 1;
+  color: #c9a46a;
+}
+
+.quality-text h3 {
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e8dec9;
+  color: #6b3f14;
+  font-family: "Zen Kurenaido", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  font-size: 26px;
+  font-weight: normal;
+}
+
+.quality-text p {
+  margin: 0 0 14px;
+  font-size: 15px;
+  line-height: 2;
+  color: #5a4028;
+}
+
+.quality-text p:last-child {
+  margin-bottom: 0;
+}
