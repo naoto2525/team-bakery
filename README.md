@@ -17,6 +17,8 @@ Git・GitHub基礎 第10回 実践演習で、チームで作る架空のパン�
 | 今日のパン | today.html |
 | 人気ランキング | ranking.html |
 | お店の歩み | history.html |
+| 店内の様子 | gallery.html |
+| こだわり | quality.html |
 | アクセス | access.html |
 
 ## メンバーと担当
@@ -28,7 +30,7 @@ Git・GitHub基礎 第10回 実践演習で、チームで作る架空のパン�
 | 菊池 昇矢 | 人気ランキング(ranking.html) |
 | 吉田 鞠 | お店の歩み(history.html) |
 | 大平直人 | 店内の様子(gallery.html) |
-| 大平直人 | 店内の様子(quality.html) |
+| 大平直人 | こだわり(quality.html) |
 | 佐藤 瑠香 | アクセス(access.html) |
 
 
